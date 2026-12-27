@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Karthikeyan &amp; Abhinaya — Wedding Invitation</title>
+  <meta name="description" content="Together with their families, S. K. Karthikeyan &amp; V. Abhinaya cordially invite you to celebrate their wedding on 18 February 2027 at Veerakumar Thirumana Mandabam, Esanatham, Karur to Dindigul Road, Ammapatti, Tamil Nadu 639203.">
+  <meta property="og:title" content="Karthikeyan &amp; Abhinaya — Wedding Invitation">
+  <meta property="og:description" content="18 February 2027 · Veerakumar Thirumana Mandabam, Esanatham, Karur to Dindigul Road, Ammapatti, Tamil Nadu 639203">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#fbe2de">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/envelope.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/couple.webp">
+  <link rel="stylesheet" href="css/styles.css?v=8">
+</head>
+<body class="locked">
+  <!-- Decorative viewport frame -->
+  <div id="frame" aria-hidden="true"></div>
+
+  <!-- Opening Envelope Gate -->
+  <div id="gate" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
+    <div class="curtain l" aria-hidden="true"></div>
+    <div class="curtain r" aria-hidden="true"></div>
+    <div class="lightsweep" aria-hidden="true"></div>
+
+    <div class="fl tl" aria-hidden="true">
+      <img src="assets/floral-tl.webp?v=3" alt="" decoding="async">
+    </div>
+    <div class="fl br" aria-hidden="true">
+      <img src="assets/floral-br.webp?v=3" alt="" decoding="async">
+    </div>
+
+    <img class="fly fly-tr" src="assets/butterfly.webp?v=3" alt="" aria-hidden="true" decoding="async">
+    <img class="fly fly-bl" src="assets/butterfly.webp?v=3" alt="" aria-hidden="true" decoding="async">
+
+    <div id="loader" aria-hidden="true">
+      <span class="loader-ring"></span>
+    </div>
+
+    <button id="seal" type="button" aria-label="Tap wax seal to open our invitation">
+      <span class="seal-inner">
+        <img id="envelope-img" src="assets/envelope.webp" alt="Karthikeyan and Abhinaya wedding invitation envelope" fetchpriority="high" decoding="sync">
+        <span class="seal-pulse" aria-hidden="true"></span>
+      </span>
+    </button>
+  </div>
+
+  <!-- Ambient petals & music control -->
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <button id="music" type="button" aria-label="Play music" aria-pressed="false">♫</button>
+
+  <main id="content">
+    <!-- Hero -->
+    <section class="hero">
+      <img class="fly fly-tr" src="assets/butterfly.webp?v=3" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="fly fly-bl" src="assets/butterfly.webp?v=3" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <div class="fl tl" aria-hidden="true">
+        <img src="assets/floral-tl.webp?v=3" alt="" loading="lazy" decoding="async">
+      </div>
+
+      <p class="eyebrow" data-r><i>Together with their families</i></p>
+      <div id="couplewrap">
+        <img class="couple" data-r="zoom" src="assets/couple.webp" alt="Karthikeyan and Abhinaya" decoding="async">
+      </div>
+      <h1 class="script name" data-r="write">S. K. Karthikeyan</h1>
+      <p class="parents" data-r><i>Son of</i> M. Soundararaj &amp; S. Kaviyarasi</p>
+      <p class="script amp" data-r>&amp;</p>
+      <h2 class="script name" data-r="write">V. Abhinaya</h2>
+      <p class="parents" data-r><i>Daughter of</i> G. Velmani &amp; V. Jamuna</p>
+    </section>
+
+    <!-- Events -->
+    <section class="events">
+      <p class="invite-line" data-r><i>cordially invite you to join the occasion of their<br>joyous commitment</i></p>
+      <div class="cards">
+        <article class="card" data-r="left">
+          <p class="caps">The wedding</p>
+          <p class="script card-day">Thursday</p>
+          <p class="date">18 February 2027</p>
+          <p class="time">4.30 AM – 6.00 AM<br>Muhurtham</p>
+        </article>
+        <article class="card" data-r="right">
+          <p class="caps">The reception</p>
+          <p class="script card-day">Wednesday</p>
+          <p class="date">17 February 2027</p>
+          <p class="time">6.00 PM onwards</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Countdown -->
+    <section class="countdown" data-r>
+      <p class="caps"><i>Counting down to our forever</i></p>
+      <div id="count" aria-live="polite"></div>
+    </section>
+
+    <!-- Venue -->
+    <section class="venue-section">
+      <p class="caps" data-r>Our wedding venue</p>
+      <img class="venue" data-r="zoom" src="assets/venue.jpg" alt="Illustration of Veerakumar Thirumana Mandabam" loading="lazy" decoding="async">
+      <h2 class="script venue-name" data-r="write">Veerakumar Thirumana Mandabam</h2>
+      <p class="venue-place" data-r>
+        Esanatham, Karur to Dindigul Road,<br>
+        Ammapatti, Tamil Nadu 639203
+      </p>
+      <a data-r class="btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Veerakumar+Kalyana+Mandapam+Esanatham+Karur+to+Dindigul+Road+Ammapatti+Tamil+Nadu+639203">View venue on map</a>
+    </section>
+
+    <!-- Wishes -->
+    <section class="wishes">
+      <div class="card wish-card" data-r>
+        <h2 class="script">Leave us a little love</h2>
+        <form id="wish">
+          <input id="nm" type="text" placeholder="Your name" aria-label="Your name" maxlength="120" required>
+          <textarea id="msg" rows="3" placeholder="Your message..." aria-label="Your message" maxlength="2000" required></textarea>
+          <button id="wish-btn" class="btn" type="submit">Send your wishes ♥</button>
+          <p id="wish-status" class="wish-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="fl br" aria-hidden="true">
+        <img src="assets/floral-br.webp?v=3" alt="" loading="lazy" decoding="async">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="caps" data-r>With love, always</p>
+    <p class="script footer-monogram" data-r="write">K &amp; A</p>
+    <p class="caps" data-r>18 · 02 · 2027</p>
+  </footer>
+
+  <!-- Customized Wishes Confirmation Modal -->
+  <div id="wish-modal" class="wish-modal" role="dialog" aria-modal="true" aria-labelledby="wish-modal-title" hidden>
+    <div class="wish-modal-backdrop" data-close-modal></div>
+    <div class="wish-modal-card" role="document">
+      <button type="button" class="wish-modal-x" aria-label="Close message" data-close-modal>&times;</button>
+      <div id="wish-modal-seal" class="wish-modal-seal" aria-hidden="true">♥</div>
+      <h3 id="wish-modal-title" class="script wish-modal-title">Thank You!</h3>
+      <p id="wish-modal-text" class="wish-modal-text">Your warm wishes have been saved with love.</p>
+      <p id="wish-modal-sign" class="wish-modal-sign">— Karthikeyan &amp; Abhinaya</p>
+      <button type="button" class="btn wish-modal-btn" data-close-modal>Close</button>
+    </div>
+  </div>
+
+  <audio id="song" loop preload="none"></audio>
+
+  <script src="js/main.js?v=8" defer></script>
+</body>
+</html>
